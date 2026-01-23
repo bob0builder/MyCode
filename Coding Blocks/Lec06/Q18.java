@@ -4,7 +4,7 @@ public class Q18 {
         int row = 1;
         int star = n-2;
         int space = 1;
-        while(row>2*n-3){
+        while(row<=2*n-3){
             //star1
             int i = 1;
             while(i<=star){
